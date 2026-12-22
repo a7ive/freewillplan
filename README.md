@@ -17,3 +17,7 @@ const way = will.elect('no weapon', 'zombie', ['run', 'fight']) // the first way
 // ... do it; if the bot dies:
 will.death()
 ```
+
+## License
+
+[MIT](LICENSE)
